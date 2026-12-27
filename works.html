@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Works — Maidul Rakib</title>
+  <meta name="description" content="Browse all television dramas and web series directed by Maidul Rakib.">
+  <meta property="og:title" content="All Works — Maidul Rakib">
+  <meta property="og:description" content="Complete filmography of Bangladeshi director Maidul Rakib including dramas, serials, and web series.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/director.webp">
+  <meta name="theme-color" content="#070709">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem('mr-theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="works.js" defer></script>
+  <script src="works-page.js" defer></script>
+</head>
+<body class="works-page">
+  <div class="grain" aria-hidden="true"></div>
+
+  <header id="header" class="scrolled">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html#home" aria-label="Maidul Rakib home">MR<span>.</span></a>
+      <nav id="nav" aria-label="Main">
+        <a href="index.html#home">Home</a>
+        <a class="current" href="works.html">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#awards">Awards</a>
+      </nav>
+      <div class="header-right">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch to light mode" title="Toggle light/dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="pill" href="index.html#contact">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+        <button id="menu" type="button" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap works-page-main">
+    <section class="works-page-hero">
+      <a class="back-link" href="index.html#work">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        <span>Back to home</span>
+      </a>
+      <p class="label">Complete Filmography</p>
+      <h1>All <em>works.</em></h1>
+      <p class="works-page-lead">Explore every television drama and web series directed by Maidul Rakib. Click any poster to watch on YouTube.</p>
+
+      <div class="works-toolbar">
+        <div class="filters" role="tablist" aria-label="Filter productions by type">
+          <button type="button" class="filter active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button type="button" class="filter" role="tab" aria-selected="false" data-filter="Drama">Drama</button>
+          <button type="button" class="filter" role="tab" aria-selected="false" data-filter="Drama series">Series</button>
+          <button type="button" class="filter" role="tab" aria-selected="false" data-filter="Web series">Web series</button>
+        </div>
+
+        <div class="toolbar-right">
+          <select id="work-sort" class="sort-select" aria-label="Sort productions">
+            <option value="views">Most viewed</option>
+            <option value="newest">Newest first</option>
+            <option value="az">Title A–Z</option>
+          </select>
+
+          <label class="search-box" aria-label="Search works">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="work-search" type="search" placeholder="Search title or cast..." autocomplete="off">
+          </label>
+        </div>
+      </div>
+      <p class="works-count" id="works-count" aria-live="polite"></p>
+    </section>
+
+    <section class="all-works-section" aria-label="Featured posters">
+      <h2 class="sub-heading">Featured posters<span>.</span></h2>
+      <div id="all-works-grid" class="all-works-grid"></div>
+    </section>
+
+    <section class="catalog-section" aria-label="Complete filmography catalog">
+      <div class="catalog-head">
+        <div>
+          <p class="label">Archive</p>
+          <h2 class="sub-heading">Complete filmography<span>.</span></h2>
+        </div>
+      </div>
+      <div id="catalog-list" class="catalog-list"></div>
+      <p id="empty-state" class="empty-state" hidden>No matching productions found. Try another filter or search term.</p>
+    </section>
+  </main>
+
+  <footer class="compact-footer">
+    <div class="wrap bottom">
+      <span class="copyright">© <span id="year">2026</span> Maidul Rakib. All rights reserved.</span>
+      <div class="socials">
+        <a href="index.html#home">Home</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="index.html#contact">Contact</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="#top" id="works-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
